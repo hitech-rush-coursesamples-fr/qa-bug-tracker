@@ -1,0 +1,45 @@
+name: Bug
+description: Défaut — titre, étapes, attendu, résultat obtenu, environnement et preuve.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Le titre de l’Issue dit ce qui est cassé et où, sur une seule ligne. Ci-dessous, un champ pour chaque partie du rapport de bug.
+  - type: textarea
+    id: steps
+    attributes:
+      label: Étapes
+      description: Liste numérotée, une action par ligne, depuis le tout début (connexion, « Réinitialiser mes données »).
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Attendu
+      description: Ce qui devrait se passer selon l’exigence, avec le numéro de l’exigence (E…).
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Résultat obtenu
+      description: "Ce que la boutique a affiché : libellés et montants affichés à l’écran, mot pour mot."
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environnement
+      description: Navigateur et sa version, système d’exploitation, taille de la fenêtre, version de la boutique en pied de page.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Preuve
+      description: Réponse du serveur, texte de l’erreur ou ligne de journal, dans un bloc de code pour que le texte reste exactement tel quel.
